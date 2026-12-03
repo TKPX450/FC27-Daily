@@ -1,15 +1,85 @@
 {
-  "updated": "2026-12-02T19:45:44.213799+01:00",
+  "updated": "2026-12-03T19:47:59.258273+01:00",
   "source": "https://fcdata.io/objectives",
   "objectives": [
     {
       "title": "Find objectives",
       "category": "Objectif",
       "status": "Actif",
-      "tasks": 2,
-      "expiry": "4 Dec 2026, 18:59",
+      "tasks": 4,
+      "expiry": "10 Dec 2026, 18:59",
       "rewards": [
-        "150 Thunderstruck Tokens"
+        "10x 78+ Gold Players Pack"
+      ]
+    },
+    {
+      "title": "Daily Fixings",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 4,
+      "expiry": "10 Dec 2026, 18:59",
+      "rewards": [
+        "10x 78+ Gold Players Pack"
+      ]
+    },
+    {
+      "title": "Weekly Rush Points",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 5,
+      "expiry": "10 Dec 2026, 18:59",
+      "rewards": [
+        "100 PL Barclaysmen Tokens"
+      ]
+    },
+    {
+      "title": "Daily Objectives",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 2,
+      "expiry": "10 Dec 2026, 18:59",
+      "rewards": [
+        "10"
+      ]
+    },
+    {
+      "title": "London Blues",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "14 Jan 2027, 08:59",
+      "rewards": [
+        "88 CM CDM CAM R 4 ★ 4 Frank Lampard PAC 81 SHO 90 PAS 87 DRI 85 DEF 78 PHY 80 OBJ 88 Frank Lampard (loan) 300 PL Barclaysmen Tokens"
+      ]
+    },
+    {
+      "title": "Welcome to Premier League Barclaysmen",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "14 Jan 2027, 08:59",
+      "rewards": [
+        "Premier League Starting XI Pack"
+      ]
+    },
+    {
+      "title": "Weekly Objectives",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 5,
+      "expiry": "10 Dec 2026, 18:59",
+      "rewards": [
+        "250"
+      ]
+    },
+    {
+      "title": "Season 3 PL Barclaysmen Tiered Objective",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 5,
+      "expiry": "14 Jan 2027, 08:59",
+      "rewards": [
+        "250 PL Barclaysmen Tokens 4x 85+ Gold Players Pack"
       ]
     },
     {
@@ -53,16 +123,6 @@
       ]
     },
     {
-      "title": "Amped Up",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "500"
-      ]
-    },
-    {
       "title": "Ultimate Weekly Play Objective Week 3",
       "category": "Objectif",
       "status": "Actif",
@@ -83,26 +143,6 @@
       ]
     },
     {
-      "title": "Weekly Objectives",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 5,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "1,000"
-      ]
-    },
-    {
-      "title": "Daily Objectives",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 2,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "10"
-      ]
-    },
-    {
       "title": "Thunderstruck Live Event Completionist",
       "category": "Objectif",
       "status": "Actif",
@@ -110,16 +150,6 @@
       "expiry": "4 Dec 2026, 18:59",
       "rewards": [
         "275 Thunderstruck Tokens"
-      ]
-    },
-    {
-      "title": "Weekly Rush Points",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 5,
-      "expiry": "3 Dec 2026, 18:59",
-      "rewards": [
-        "2x 84+ Gold Players Pack"
       ]
     },
     {
@@ -133,11 +163,21 @@
       ]
     },
     {
-      "title": "Thunderstruck Daily Play Completionist",
+      "title": "Thunderstruck Daily Play",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "4 Dec 2026, 18:59",
+      "rewards": [
+        "15 Thunderstruck Tokens"
+      ]
+    },
+    {
+      "title": "Daily Login Upgrade SBC Completionist",
       "category": "Objectif",
       "status": "Actif",
       "tasks": 8,
-      "expiry": "4 Dec 2026, 18:59",
+      "expiry": "4 Dec 2026, 19:00",
       "rewards": [
         "100 Thunderstruck Tokens Thunderstruck Premium Badge"
       ]
@@ -153,33 +193,13 @@
       ]
     },
     {
-      "title": "Daily Login Upgrade SBC Completionist",
+      "title": "Thunderstruck Daily Play Completionist",
       "category": "Objectif",
       "status": "Actif",
       "tasks": 8,
-      "expiry": "4 Dec 2026, 19:00",
-      "rewards": [
-        "100 Thunderstruck Tokens Thunderstruck Premium Badge"
-      ]
-    },
-    {
-      "title": "Thunderstruck Daily Play",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
       "expiry": "4 Dec 2026, 18:59",
       "rewards": [
-        "15 Thunderstruck Tokens"
-      ]
-    },
-    {
-      "title": "Season 2 Chase",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 5,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "2,000"
+        "100 Thunderstruck Tokens Thunderstruck Premium Badge"
       ]
     },
     {
@@ -200,136 +220,6 @@
       "expiry": "11 Dec 2026, 18:59",
       "rewards": [
         "Hall of FUT Premium Badge"
-      ]
-    },
-    {
-      "title": "Ultimate Scream Evolving - Stage 1 Kit",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "Ultimate Scream - Kit 2 200"
-      ]
-    },
-    {
-      "title": "Ultimate Scream Evolving - Stage 2 Kit",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "Ultimate Scream - Kit 3 200"
-      ]
-    },
-    {
-      "title": "Ultimate Scream Evolving - Stage 3 Kit",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "7x 82+ Gold Players Pack 400"
-      ]
-    },
-    {
-      "title": "Seasonal Objective",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 5,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "1,500"
-      ]
-    },
-    {
-      "title": "FC Heritage Circuit Professional Event",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 5,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "2x 81+ Gold Players Pack"
-      ]
-    },
-    {
-      "title": "FC Heritage Circuit World Class Event",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 5,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "2x 82+ Gold Players Pack"
-      ]
-    },
-    {
-      "title": "FC Heritage Circuit Completionist",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "84 CB R 3 ★ 3 Jeremiah St. Juste PAC 90 SHO 66 PAS 70 DRI 73 DEF 80 PHY 79 OBJ 84 Jeremiah St. Juste"
-      ]
-    },
-    {
-      "title": "Season 2 Daily Knockout Tournament Weekly Play",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 1,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "Shadow"
-      ]
-    },
-    {
-      "title": "Season 2 Daily Knockout Tournament Weekly Play Completionist",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 5,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "84 CDM CB CM R 3 ★ 4 Axel Witsel PAC 79 SHO 74 PAS 84 DRI 80 DEF 83 PHY 84 OBJ 84 Axel Witsel"
-      ]
-    },
-    {
-      "title": "FC Heritage Circuit Semi-Pro Event",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 5,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "2x 80+ Gold Players Pack"
-      ]
-    },
-    {
-      "title": "FC Heritage Circuit Kick Off Event",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 4,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "2x 79+ Gold Players Pack"
-      ]
-    },
-    {
-      "title": "Season 2 Daily Knockout Tournament",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 8,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "85 LB LM L 4 ★ 3 Olga Carmona PAC 88 SHO 76 PAS 80 DRI 82 DEF 82 PHY 77 OBJ 85 Olga Carmona"
-      ]
-    },
-    {
-      "title": "FC Heritage Circuit Tournament",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 7,
-      "expiry": "3 Dec 2026, 08:59",
-      "rewards": [
-        "85 ST CM CAM R 4 ★ 4 Alexis Sánchez PAC 86 SHO 83 PAS 82 DRI 85 DEF 56 PHY 72 OBJ 85 Alexis Sánchez"
       ]
     },
     {
@@ -363,13 +253,13 @@
       ]
     },
     {
-      "title": "Co-Op Milestone",
+      "title": "Transfer Market Milestone",
       "category": "Objectif",
       "status": "Actif",
-      "tasks": 3,
+      "tasks": 4,
       "expiry": "1 Oct 2031, 18:59",
       "rewards": [
-        "5,000 Coins 80+ Gold Player Pack"
+        "Coin Boost"
       ]
     },
     {
@@ -413,6 +303,126 @@
       ]
     },
     {
+      "title": "Squad Building Mastery",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "1 Oct 2031, 18:59",
+      "rewards": [
+        "Stadium Trophy 2x 83+ Gold Players Pack"
+      ]
+    },
+    {
+      "title": "Transfer Market Mastery",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 6,
+      "expiry": "1 Oct 2031, 18:59",
+      "rewards": [
+        "Stadium Trophy 2x 82+ Gold Players Pack + 1 more rewards"
+      ]
+    },
+    {
+      "title": "First Team Dreams",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "1 Oct 2031, 18:59",
+      "rewards": [
+        "Engine 81 LB RM LM RW LW R 3 ★ 4 Keane Lewis-Potter PAC 81 SHO 74 PAS 78 DRI 82 DEF 76 PHY 70 OBJ 81 Keane Lewis-Potter"
+      ]
+    },
+    {
+      "title": "Live Events Mastery",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "1 Oct 2031, 18:59",
+      "rewards": [
+        "Giant Gold Pack"
+      ]
+    },
+    {
+      "title": "Rivals Mastery",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "1 Oct 2031, 18:59",
+      "rewards": [
+        "Large Gold Players Pack"
+      ]
+    },
+    {
+      "title": "Champions Mastery",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "1 Oct 2031, 18:59",
+      "rewards": [
+        "50,000 Coins 86+ Gold Player Pack + 2 more rewards"
+      ]
+    },
+    {
+      "title": "Draft Milestone",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "1 Oct 2031, 18:59",
+      "rewards": [
+        "Large Gold Pack"
+      ]
+    },
+    {
+      "title": "Co-Op Milestone",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "1 Oct 2031, 18:59",
+      "rewards": [
+        "5,000 Coins 80+ Gold Player Pack"
+      ]
+    },
+    {
+      "title": "Rising Through the Ranks",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 5,
+      "expiry": "1 Oct 2031, 18:59",
+      "rewards": [
+        "2x 80-83 Premier League Gold Players Pack Transfer Market Access"
+      ]
+    },
+    {
+      "title": "Squad Building Milestone",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "1 Oct 2031, 18:59",
+      "rewards": [
+        "Large Gold Pack"
+      ]
+    },
+    {
+      "title": "Gallery Milestone",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 5,
+      "expiry": "1 Oct 2031, 18:59",
+      "rewards": [
+        "Gallery Excellence"
+      ]
+    },
+    {
+      "title": "Rush Milestone",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 6,
+      "expiry": "1 Oct 2031, 18:59",
+      "rewards": [
+        "1 Of 2 78+ Gold Player Pick Coin Boost"
+      ]
+    },
+    {
       "title": "Squad Battles Mastery",
       "category": "Objectif",
       "status": "Actif",
@@ -443,83 +453,13 @@
       ]
     },
     {
-      "title": "First Team Dreams",
+      "title": "Moments Stars Milestone",
       "category": "Objectif",
       "status": "Actif",
       "tasks": 3,
       "expiry": "1 Oct 2031, 18:59",
       "rewards": [
-        "Engine 81 LB RM LM RW LW R 3 ★ 4 Keane Lewis-Potter PAC 81 SHO 74 PAS 78 DRI 82 DEF 76 PHY 70 OBJ 81 Keane Lewis-Potter"
-      ]
-    },
-    {
-      "title": "Transfer Market Milestone",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 4,
-      "expiry": "1 Oct 2031, 18:59",
-      "rewards": [
-        "Coin Boost"
-      ]
-    },
-    {
-      "title": "Squad Building Mastery",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "1 Oct 2031, 18:59",
-      "rewards": [
-        "Stadium Trophy 2x 83+ Gold Players Pack"
-      ]
-    },
-    {
-      "title": "Transfer Market Mastery",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 6,
-      "expiry": "1 Oct 2031, 18:59",
-      "rewards": [
-        "Stadium Trophy 2x 82+ Gold Players Pack + 1 more rewards"
-      ]
-    },
-    {
-      "title": "Rising Through the Ranks",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 5,
-      "expiry": "1 Oct 2031, 18:59",
-      "rewards": [
-        "2x 80-83 Premier League Gold Players Pack Transfer Market Access"
-      ]
-    },
-    {
-      "title": "Draft Milestone",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "1 Oct 2031, 18:59",
-      "rewards": [
-        "Large Gold Pack"
-      ]
-    },
-    {
-      "title": "Gallery Milestone",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 5,
-      "expiry": "1 Oct 2031, 18:59",
-      "rewards": [
-        "Gallery Excellence"
-      ]
-    },
-    {
-      "title": "Live Events Mastery",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "1 Oct 2031, 18:59",
-      "rewards": [
-        "Giant Gold Pack"
+        "Coin Boost 5,000 Coins"
       ]
     },
     {
@@ -533,56 +473,6 @@
       ]
     },
     {
-      "title": "Rivals Mastery",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "1 Oct 2031, 18:59",
-      "rewards": [
-        "Large Gold Players Pack"
-      ]
-    },
-    {
-      "title": "Champions Mastery",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "1 Oct 2031, 18:59",
-      "rewards": [
-        "50,000 Coins 86+ Gold Player Pack + 2 more rewards"
-      ]
-    },
-    {
-      "title": "Squad Building Milestone",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "1 Oct 2031, 18:59",
-      "rewards": [
-        "Large Gold Pack"
-      ]
-    },
-    {
-      "title": "Moments Stars Milestone",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "1 Oct 2031, 18:59",
-      "rewards": [
-        "Coin Boost 5,000 Coins"
-      ]
-    },
-    {
-      "title": "Rush Milestone",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 6,
-      "expiry": "1 Oct 2031, 18:59",
-      "rewards": [
-        "1 Of 2 78+ Gold Player Pick Coin Boost"
-      ]
-    },
-    {
       "title": "Total Football",
       "category": "Objectif",
       "status": "Actif",
@@ -593,16 +483,6 @@
       ]
     },
     {
-      "title": "FC Pro Bonus",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 2,
-      "expiry": "2 Dec 2026, 18:59",
-      "rewards": [
-        "1 Of 2 84+ Gold Player Pick"
-      ]
-    },
-    {
       "title": "Silvers Daily Knockout Tournament",
       "category": "Objectif",
       "status": "Actif",
@@ -610,6 +490,16 @@
       "expiry": "2 Dec 2026, 18:59",
       "rewards": [
         "150 Thunderstruck Tokens 500"
+      ]
+    },
+    {
+      "title": "FC Pro Bonus",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 2,
+      "expiry": "2 Dec 2026, 18:59",
+      "rewards": [
+        "1 Of 2 84+ Gold Player Pick"
       ]
     },
     {
@@ -643,6 +533,16 @@
       ]
     },
     {
+      "title": "Amped Up",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "500"
+      ]
+    },
+    {
       "title": "Thunderstruck First to 2",
       "category": "Objectif",
       "status": "Actif",
@@ -663,13 +563,13 @@
       ]
     },
     {
-      "title": "Ultimate Gauntlet 4",
+      "title": "Thunder and Lightning",
       "category": "Objectif",
       "status": "Actif",
-      "tasks": 10,
+      "tasks": 5,
       "expiry": "27 Nov 2026, 18:59",
       "rewards": [
-        "400 Thunderstruck Tokens"
+        "100 Thunderstruck Tokens 500"
       ]
     },
     {
@@ -683,13 +583,23 @@
       ]
     },
     {
-      "title": "Thunder and Lightning",
+      "title": "Ultimate Gauntlet 4",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 10,
+      "expiry": "27 Nov 2026, 18:59",
+      "rewards": [
+        "400 Thunderstruck Tokens"
+      ]
+    },
+    {
+      "title": "Season 2 Chase",
       "category": "Objectif",
       "status": "Actif",
       "tasks": 5,
-      "expiry": "27 Nov 2026, 18:59",
+      "expiry": "3 Dec 2026, 08:59",
       "rewards": [
-        "100 Thunderstruck Tokens 500"
+        "2,000"
       ]
     },
     {
@@ -713,6 +623,16 @@
       ]
     },
     {
+      "title": "HOF: Unleashed League Bonus",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 4,
+      "expiry": "20 Nov 2026, 18:59",
+      "rewards": [
+        "2x 85+ Gold Players Pack"
+      ]
+    },
+    {
       "title": "HOF: Unleashed League",
       "category": "Objectif",
       "status": "Actif",
@@ -723,13 +643,43 @@
       ]
     },
     {
-      "title": "HOF: Unleashed League Bonus",
+      "title": "Ultimate Scream Evolving - Stage 2 Kit",
       "category": "Objectif",
       "status": "Actif",
-      "tasks": 4,
-      "expiry": "20 Nov 2026, 18:59",
+      "tasks": 3,
+      "expiry": "3 Dec 2026, 08:59",
       "rewards": [
-        "2x 85+ Gold Players Pack"
+        "Ultimate Scream - Kit 3 200"
+      ]
+    },
+    {
+      "title": "Ultimate Scream Evolving - Stage 1 Kit",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "Ultimate Scream - Kit 2 200"
+      ]
+    },
+    {
+      "title": "Ultimate Scream Evolving - Stage 3 Kit",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "7x 82+ Gold Players Pack 400"
+      ]
+    },
+    {
+      "title": "Seasonal Objective",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 5,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "1,500"
       ]
     },
     {
@@ -783,16 +733,6 @@
       ]
     },
     {
-      "title": "Ultimate Gauntlet 3",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 10,
-      "expiry": "13 Nov 2026, 18:59",
-      "rewards": [
-        "85 CM CDM CAM R 3 ★ 4 Aleix García PAC 80 SHO 78 PAS 86 DRI 86 DEF 82 PHY 80 OBJ 85 Aleix García"
-      ]
-    },
-    {
       "title": "Road to the Knockouts Event",
       "category": "Objectif",
       "status": "Actif",
@@ -803,6 +743,16 @@
       ]
     },
     {
+      "title": "Ultimate Gauntlet 3",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 10,
+      "expiry": "13 Nov 2026, 18:59",
+      "rewards": [
+        "85 CM CDM CAM R 3 ★ 4 Aleix García PAC 80 SHO 78 PAS 86 DRI 86 DEF 82 PHY 80 OBJ 85 Aleix García"
+      ]
+    },
+    {
       "title": "FC Pro Open Global Qualifier",
       "category": "Objectif",
       "status": "Actif",
@@ -810,6 +760,16 @@
       "expiry": "21 Nov 2026, 18:59",
       "rewards": [
         "5x 80+ Gold Players Pack"
+      ]
+    },
+    {
+      "title": "Silver Bullets Flash Rush",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "4 Nov 2026, 18:59",
+      "rewards": [
+        "100 Ultimate Scream Tokens 150"
       ]
     },
     {
@@ -833,16 +793,6 @@
       ]
     },
     {
-      "title": "Silver Bullets Flash Rush",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "4 Nov 2026, 18:59",
-      "rewards": [
-        "100 Ultimate Scream Tokens 150"
-      ]
-    },
-    {
       "title": "Hannibal's Haunting",
       "category": "Objectif",
       "status": "Actif",
@@ -853,16 +803,6 @@
       ]
     },
     {
-      "title": "Bundesliga x Playmobil Kit",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 3,
-      "expiry": "13 Nov 2026, 18:59",
-      "rewards": [
-        "Bundesliga X Playmobil"
-      ]
-    },
-    {
       "title": "Liga BBVA MX is back",
       "category": "Objectif",
       "status": "Actif",
@@ -870,6 +810,16 @@
       "expiry": "6 Nov 2026, 18:59",
       "rewards": [
         "âLiga BBVA MX is Back' Pack"
+      ]
+    },
+    {
+      "title": "Bundesliga x Playmobil Kit",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "13 Nov 2026, 18:59",
+      "rewards": [
+        "Bundesliga X Playmobil"
       ]
     },
     {
@@ -913,16 +863,6 @@
       ]
     },
     {
-      "title": "Ultimate Scream Gallery",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 5,
-      "expiry": "20 Nov 2026, 18:59",
-      "rewards": [
-        "Adidas Cnxt25 Pro Ball"
-      ]
-    },
-    {
       "title": "Ultimate Scream Puzzle Completionist",
       "category": "Objectif",
       "status": "Actif",
@@ -933,6 +873,16 @@
       ]
     },
     {
+      "title": "Ultimate Scream Gallery",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 5,
+      "expiry": "20 Nov 2026, 18:59",
+      "rewards": [
+        "Adidas Cnxt25 Pro Ball"
+      ]
+    },
+    {
       "title": "Phantom Playgrounds",
       "category": "Objectif",
       "status": "Actif",
@@ -940,6 +890,96 @@
       "expiry": "6 Nov 2026, 18:59",
       "rewards": [
         "100 Ultimate Scream Tokens 50"
+      ]
+    },
+    {
+      "title": "FC Heritage Circuit Completionist",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 3,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "84 CB R 3 ★ 3 Jeremiah St. Juste PAC 90 SHO 66 PAS 70 DRI 73 DEF 80 PHY 79 OBJ 84 Jeremiah St. Juste"
+      ]
+    },
+    {
+      "title": "Season 2 Daily Knockout Tournament Weekly Play",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 1,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "Shadow"
+      ]
+    },
+    {
+      "title": "FC Heritage Circuit World Class Event",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 5,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "2x 82+ Gold Players Pack"
+      ]
+    },
+    {
+      "title": "FC Heritage Circuit Semi-Pro Event",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 5,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "2x 80+ Gold Players Pack"
+      ]
+    },
+    {
+      "title": "FC Heritage Circuit Professional Event",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 5,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "2x 81+ Gold Players Pack"
+      ]
+    },
+    {
+      "title": "FC Heritage Circuit Kick Off Event",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 4,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "2x 79+ Gold Players Pack"
+      ]
+    },
+    {
+      "title": "Season 2 Daily Knockout Tournament",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 8,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "85 LB LM L 4 ★ 3 Olga Carmona PAC 88 SHO 76 PAS 80 DRI 82 DEF 82 PHY 77 OBJ 85 Olga Carmona"
+      ]
+    },
+    {
+      "title": "FC Heritage Circuit Tournament",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 7,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "85 ST CM CAM R 4 ★ 4 Alexis Sánchez PAC 86 SHO 83 PAS 82 DRI 85 DEF 56 PHY 72 OBJ 85 Alexis Sánchez"
+      ]
+    },
+    {
+      "title": "Season 2 Daily Knockout Tournament Weekly Play Completionist",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 5,
+      "expiry": "3 Dec 2026, 08:59",
+      "rewards": [
+        "84 CDM CB CM R 3 ★ 4 Axel Witsel PAC 79 SHO 74 PAS 84 DRI 80 DEF 83 PHY 84 OBJ 84 Axel Witsel"
       ]
     },
     {
@@ -963,16 +1003,6 @@
       ]
     },
     {
-      "title": "Future Stars: Milton Delgado",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 4,
-      "expiry": "23 Oct 2026, 18:59",
-      "rewards": [
-        "84 CM CDM R 3 ★ 3 Milton Delgado PAC 82 SHO 67 PAS 77 DRI 84 DEF 82 PHY 81 OBJ 84 Milton Delgado"
-      ]
-    },
-    {
       "title": "No Room for Racism",
       "category": "Objectif",
       "status": "Actif",
@@ -983,13 +1013,23 @@
       ]
     },
     {
-      "title": "Future Stars",
+      "title": "Future Stars: Milton Delgado",
       "category": "Objectif",
       "status": "Actif",
       "tasks": 4,
-      "expiry": "22 Oct 2026, 08:59",
+      "expiry": "23 Oct 2026, 18:59",
       "rewards": [
-        "500"
+        "84 CM CDM R 3 ★ 3 Milton Delgado PAC 82 SHO 67 PAS 77 DRI 84 DEF 82 PHY 81 OBJ 84 Milton Delgado"
+      ]
+    },
+    {
+      "title": "Ultimate Gauntlet 2",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 10,
+      "expiry": "23 Oct 2026, 18:59",
+      "rewards": [
+        "85 CAM ST R 4 ★ 3 Julio César Enciso PAC 85 SHO 83 PAS 84 DRI 87 DEF 39 PHY 66 OBJ 85 Julio César Enciso 84 CAM RM CM RW L 4 ★ 3 Brajan Gruda PAC 84 SHO 79 PAS 80 DRI 89 DEF 40 PHY 74 OBJ 84 Brajan Gruda + 1 more rewards"
       ]
     },
     {
@@ -1003,13 +1043,13 @@
       ]
     },
     {
-      "title": "Ultimate Gauntlet 2",
+      "title": "Future Stars",
       "category": "Objectif",
       "status": "Actif",
-      "tasks": 10,
-      "expiry": "23 Oct 2026, 18:59",
+      "tasks": 4,
+      "expiry": "22 Oct 2026, 08:59",
       "rewards": [
-        "85 CAM ST R 4 ★ 3 Julio César Enciso PAC 85 SHO 83 PAS 84 DRI 87 DEF 39 PHY 66 OBJ 85 Julio César Enciso 84 CAM RM CM RW L 4 ★ 3 Brajan Gruda PAC 84 SHO 79 PAS 80 DRI 89 DEF 40 PHY 74 OBJ 84 Brajan Gruda + 1 more rewards"
+        "500"
       ]
     },
     {
@@ -1063,16 +1103,6 @@
       ]
     },
     {
-      "title": "Back to Basics Objective",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 6,
-      "expiry": "16 Oct 2026, 18:59",
-      "rewards": [
-        "84 CAM CDM CM R 3 ★ 3 Wieke Kaptein PAC 79 SHO 80 PAS 82 DRI 84 DEF 78 PHY 79 OBJ 84 Wieke Kaptein 150"
-      ]
-    },
-    {
       "title": "Future Stars Celebration",
       "category": "Objectif",
       "status": "Actif",
@@ -1080,6 +1110,16 @@
       "expiry": "16 Oct 2026, 18:59",
       "rewards": [
         "Award"
+      ]
+    },
+    {
+      "title": "Back to Basics Objective",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 6,
+      "expiry": "16 Oct 2026, 18:59",
+      "rewards": [
+        "84 CAM CDM CM R 3 ★ 3 Wieke Kaptein PAC 79 SHO 80 PAS 82 DRI 84 DEF 78 PHY 79 OBJ 84 Wieke Kaptein 150"
       ]
     },
     {
@@ -1123,16 +1163,6 @@
       ]
     },
     {
-      "title": "Destined for Glory Exhibition",
-      "category": "Objectif",
-      "status": "Actif",
-      "tasks": 6,
-      "expiry": "2 Oct 2026, 18:59",
-      "rewards": [
-        "84 CDM CM R 3 ★ 3 Édouard Michut PAC 79 SHO 70 PAS 81 DRI 84 DEF 76 PHY 77 OBJ 84 Édouard Michut"
-      ]
-    },
-    {
       "title": "Squad Foundations: Shunsuke Mito",
       "category": "Objectif",
       "status": "Actif",
@@ -1140,6 +1170,16 @@
       "expiry": "3 Oct 2026, 18:59",
       "rewards": [
         "100 83 LM RM RW LW R 3 ★ 4 Shunsuke Mito PAC 87 SHO 77 PAS 75 DRI 85 DEF 46 PHY 66 OBJ 83 Shunsuke Mito"
+      ]
+    },
+    {
+      "title": "Destined for Glory Exhibition",
+      "category": "Objectif",
+      "status": "Actif",
+      "tasks": 6,
+      "expiry": "2 Oct 2026, 18:59",
+      "rewards": [
+        "84 CDM CM R 3 ★ 3 Édouard Michut PAC 79 SHO 70 PAS 81 DRI 84 DEF 76 PHY 77 OBJ 84 Édouard Michut"
       ]
     },
     {
@@ -1173,13 +1213,13 @@
       ]
     },
     {
-      "title": "Ones We Watched World Class Challenge",
+      "title": "Ones We Watched Professional Challenge",
       "category": "Objectif",
       "status": "Actif",
       "tasks": 4,
       "expiry": "22 Oct 2026, 08:59",
       "rewards": [
-        "5x 78+ Premier League Gold Players Pack"
+        "3x 78+ Serie A Gold Players Pack"
       ]
     },
     {
@@ -1233,13 +1273,13 @@
       ]
     },
     {
-      "title": "Ones We Watched Professional Challenge",
+      "title": "Ones We Watched World Class Challenge",
       "category": "Objectif",
       "status": "Actif",
       "tasks": 4,
       "expiry": "22 Oct 2026, 08:59",
       "rewards": [
-        "3x 78+ Serie A Gold Players Pack"
+        "5x 78+ Premier League Gold Players Pack"
       ]
     },
     {
@@ -1266,40 +1306,40 @@
       "title": "FCData footer",
       "category": "Objectif",
       "status": "Actif",
-      "tasks": 2,
-      "expiry": "4 Dec 2026, 18:59",
+      "tasks": 4,
+      "expiry": "10 Dec 2026, 18:59",
       "rewards": [
-        "150 Thunderstruck Tokens"
+        "10x 78+ Gold Players Pack"
       ]
     },
     {
       "title": "Players",
       "category": "Objectif",
       "status": "Actif",
-      "tasks": 2,
-      "expiry": "4 Dec 2026, 18:59",
+      "tasks": 4,
+      "expiry": "10 Dec 2026, 18:59",
       "rewards": [
-        "150 Thunderstruck Tokens"
+        "10x 78+ Gold Players Pack"
       ]
     },
     {
       "title": "Tools",
       "category": "Objectif",
       "status": "Actif",
-      "tasks": 2,
-      "expiry": "4 Dec 2026, 18:59",
+      "tasks": 4,
+      "expiry": "10 Dec 2026, 18:59",
       "rewards": [
-        "150 Thunderstruck Tokens"
+        "10x 78+ Gold Players Pack"
       ]
     },
     {
       "title": "FCData",
       "category": "Objectif",
       "status": "Actif",
-      "tasks": 2,
-      "expiry": "4 Dec 2026, 18:59",
+      "tasks": 4,
+      "expiry": "10 Dec 2026, 18:59",
       "rewards": [
-        "150 Thunderstruck Tokens"
+        "10x 78+ Gold Players Pack"
       ]
     }
   ]
